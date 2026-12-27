@@ -1,20 +1,26 @@
 # Portfólio acadêmico — Programação e Front-end
 
-Coleção organizada de projetos escolares e exercícios em Python, HTML, CSS e JavaScript.
+Este repositório está sendo preparado para reunir projetos escolares e exercícios em Python, HTML, CSS e JavaScript.
 
-## Conteúdo
+## Conteúdo planejado
 
-O arquivo `portfolio-ifrn-organizado-v2.zip` contém:
-- Projeto de jogo em Python, com versões 1.0.1 e 3.0.0w.
-- Exercícios independentes de Python, reunidos de diferentes pastas e sem cópias idênticas.
+A coleção organizada localmente contém:
+- Jogo em Python com versões 1.0.1, variante main2 e versão 3.0.0w.
+- Exercícios independentes de Python.
 - Duas versões do site SENTRIX Cybersecurity.
 - Exercícios de HTML, CSS e JavaScript.
-- Um rascunho incompleto preservado separadamente.
+- Rascunho incompleto preservado separadamente.
 
-## Como usar
+## Estado atual
 
-Baixe o ZIP e extraia-o para visualizar a estrutura completa de pastas. Consulte os arquivos `README.md` e `REVISAO_ANTES_DE_PUBLICAR.md` dentro do pacote.
+O pacote completo foi organizado em um arquivo ZIP nesta conversa, mas **os arquivos-fonte ainda não foram enviados para este repositório**. O README foi publicado como página inicial; a estrutura de código continua pendente de upload.
+
+[Repositório no GitHub](https://github.com/netinho292010-gif/Meu-1-)
 
 ## Observações
 
-Este repositório foi organizado a partir dos arquivos enviados pelo autor. Alguns exercícios estão incompletos e nem todos foram executados. Dados de estudantes, páginas com matrículas e materiais de terceiros não foram incluídos na cópia pública preparada.
+Os ZIPs originais continham cópias repetidas, dados de estudantes e alguns materiais de terceiros. A cópia organizada removeu duplicatas exatas, arquivos com dados pessoais de estudantes e materiais externos não necessários ao portfólio. Exercícios com erros ou incompletos foram preservados e identificados como tal.
+
+A versão mais recente do jogo recebida está identificada no código como **ROBLOX 3.0.0w**; ela não foi renomeada para TIBIA, pois o código-fonte enviado ainda usa o título ROBLOX.
+
+Os projetos WordPress Mercadinho Santa Rita e Na Minha Rua Conecta, e o protótipo NEXIF no Figma, foram mencionados no histórico, mas seus arquivos/exportações não estão nos ZIPs recebidos.
