@@ -1,22 +1,20 @@
-# Como importar a coleção para este repositório
+# Como colocar os projetos aqui
 
-O pacote organizado está disponível no anexo ZIP desta conversa. Para colocar a coleção dentro deste repositório usando Linux:
+1. Baixe o arquivo `meus-projetos-ifrn.zip` que está anexado na conversa.
+2. No terminal, clone este repositório:
 
-1. Baixe `portfolio-ifrn-organizado-v2.zip` desta conversa.
-2. Clone o repositório, caso ainda não esteja no computador:
    ```bash
    git clone https://github.com/netinho292010-gif/Meu-1-.git
    cd Meu-1-
    ```
-3. Torne o script executável:
+
+3. Deixe o ZIP na pasta Downloads e execute:
+
    ```bash
    chmod +x scripts/importar_portfolio.sh
+   ./scripts/importar_portfolio.sh "$HOME/Downloads/meus-projetos-ifrn.zip"
    ```
-4. Execute passando o caminho completo do ZIP:
-   ```bash
-   ./scripts/importar_portfolio.sh "$HOME/Downloads/portfolio-ifrn-organizado-v2.zip"
-   ```
-   Ajuste o caminho se o arquivo estiver em outra pasta.
-5. O script extrai a coleção para `portfolio-academico/`, mostra os arquivos que serão adicionados e pede confirmação antes de criar o commit e antes de fazer o push.
 
-O envio depende de o Git estar autenticado na sua conta do GitHub no computador. O script não apaga nem substitui o README principal do repositório.
+O script coloca os arquivos na pasta `portfolio-academico`. Antes de criar o commit e enviar para o GitHub, ele pede confirmação.
+
+É preciso estar com o Git configurado e conectado à sua conta no computador.
