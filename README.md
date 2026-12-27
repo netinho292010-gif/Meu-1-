@@ -13,7 +13,9 @@ A coleção organizada localmente contém:
 
 ## Estado atual
 
-O pacote completo foi organizado em um arquivo ZIP nesta conversa, mas **os arquivos-fonte ainda não foram enviados para este repositório**. O README foi publicado como página inicial; a estrutura de código continua pendente de upload.
+O pacote completo foi organizado em um arquivo ZIP nesta conversa, mas **os arquivos-fonte ainda não foram enviados para este repositório**. O README, o script de importação e as instruções já estão publicados; a coleção de código continua pendente de upload.
+
+Consulte [`IMPORTAR_PORTFOLIO.md`](IMPORTAR_PORTFOLIO.md) para importar o ZIP para a pasta `portfolio-academico/` usando Linux. O script está em [`scripts/importar_portfolio.sh`](scripts/importar_portfolio.sh).
 
 [Repositório no GitHub](https://github.com/netinho292010-gif/Meu-1-)
 
