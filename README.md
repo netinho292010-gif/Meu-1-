@@ -1,7 +1,8 @@
 # Meus projetos
 
-Estou reunindo aqui alguns trabalhos que fiz no IFRN, principalmente nas aulas de programação e front-end.
+Aqui estão alguns projetos e exercícios que fui fazendo nas aulas do IFRN.
 
-Os projetos ficam separados por pastas. Há exercícios em Python, versões do jogo que fui desenvolvendo e páginas feitas com HTML, CSS e JavaScript. Alguns trabalhos ainda precisam de ajustes, então mantive as versões antigas quando tinham mudanças no código.
+- [Python](portfolio-academico/python/)
+- [Front-end](portfolio-academico/front-end/)
 
-Os arquivos estão sendo adicionados aos poucos. Para colocar o restante da coleção neste repositório, siga as instruções em [IMPORTAR_PORTFOLIO.md](IMPORTAR_PORTFOLIO.md).
+Dentro das pastas estão os exercícios, as versões do jogo e as duas versões do site SENTRIX. Alguns arquivos ainda estão incompletos; deixei as versões diferentes para guardar as mudanças que fiz ao longo do tempo.

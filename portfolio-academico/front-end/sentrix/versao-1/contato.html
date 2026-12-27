@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Francisco Ferreira</title>
+    <link rel="stylesheet" type="text/css" href="estilo.css">
+</head>
+<body>
+    <header id="cabecalho">
+        <div class="conteudo cabecalho-conteudo">
+            <p id="marca">Francisco Andrade <span>SENTRIX</span></p>
+            <nav>
+                <a href="index.html">Início</a>
+                <a href="servicos.html">Serviços</a>
+                <a href="contato.html">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="conteudo" id="principal">
+        <section>
+            <h1>Contato</h1>
+            <p>Para conversar sobre segurança da informação ou tirar dúvidas sobre os serviços, preencha os campos abaixo.</p>
+            <p>Também é possível entrar em contato pelo e-mail <a href="mailto:seu-email@exemplo.com">seu-email@exemplo.com</a>.</p>
+        </section>
+
+        <form action="contato.html" method="get">
+            <fieldset>
+                <legend>Dados para contato</legend>
+
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+
+                <label for="tipo">Serviço de interesse:</label>
+                <select id="tipo" name="servico" required>
+                    <option value="">Selecione</option>
+                    <option value="Auditoria de seguranca">Auditoria de segurança</option>
+                    <option value="Protecao de redes">Proteção de redes</option>
+                    <option value="Gestao de vulnerabilidades">Gestão de vulnerabilidades</option>
+                    <option value="Resposta a incidentes">Resposta a incidentes</option>
+                    <option value="Consultoria">Consultoria em segurança digital</option>
+                    <option value="Outro">Outro assunto</option>
+                </select>
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" rows="6" placeholder="Escreva sua mensagem" required></textarea>
+
+                <input class="botao-enviar" type="submit" value="Enviar">
+                <input class="botao-limpar" type="reset" value="Limpar">
+            </fieldset>
+        </form>
+
+    </main>
+
+    <footer id="rodape">
+        <div class="conteudo rodape-conteudo">
+            <div class="rodape-coluna">
+                <strong>FRANCISCO FERREIRA DE ANDRADE NETO</strong>
+                <p>Especialista em Segurança da Informação</p>
+                <p>SENTRIX Cybersecurity</p>
+            </div>
+
+            <div class="rodape-coluna">
+                <h3>Contato</h3>
+                <p><a href="mailto:seu-email@exemplo.com">seu-email@exemplo.com</a></p>
+                <p><a href="tel:+55 (00) 00000-0000">(84) 98657 - 7966</a></p>
+            </div>
+
+            <div class="rodape-coluna">
+                <h3>Localização</h3>
+                <p>Luxemburgo, Luxemburgo</p>
+                <p>Atendimento remoto no Brasil e no exterior.</p>
+    </footer>
+</body>
+</html>

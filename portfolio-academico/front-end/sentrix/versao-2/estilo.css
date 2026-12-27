@@ -1,0 +1,264 @@
+/* Folha de estilo da SENTRIX Cybersecurity */
+
+body {
+    background-color: #090D16;
+    color: #F8FAFC;
+    font-family: Arial, Verdana, sans-serif;
+    font-size: 16px;
+    margin: 0;
+}
+
+#cabecalho {
+    background-color: #111827;
+    border-bottom: 2px solid #38BDF8;
+    padding: 18px 0;
+}
+
+.conteudo {
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+#marca {
+    color: #38BDF8;
+    font-size: 25px;
+    font-weight: bold;
+    margin: 0 0 12px 0;
+}
+
+#marca span {
+    color: #F8FAFC;
+    font-size: 12px;
+}
+
+nav a {
+    color: #F8FAFC;
+    margin-right: 22px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #38BDF8;
+}
+
+#principal {
+    padding-top: 28px;
+    padding-bottom: 35px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h1 {
+    color: #38BDF8;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #F8FAFC;
+    font-size: 22px;
+    margin-top: 25px;
+}
+
+p {
+    line-height: 1.6;
+}
+
+.identificacao {
+    color: #38BDF8;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.frase {
+    border-left: 3px solid #38BDF8;
+    color: #F8FAFC;
+    margin-top: 22px;
+    padding: 8px 14px;
+}
+
+.botao,
+.botao-enviar {
+    background-color: #38BDF8;
+    border: 1px solid #38BDF8;
+    color: #090D16;
+    display: inline-block;
+    font-weight: bold;
+    padding: 10px 16px;
+    text-decoration: none;
+}
+
+.botao:hover,
+.botao-enviar:hover {
+    background-color: #38BDF8;
+    border-color: #38BDF8;
+}
+
+ul,
+ol {
+    line-height: 1.9;
+    padding-left: 24px;
+}
+
+table {
+    border-collapse: collapse;
+    margin-top: 15px;
+    width: 100%;
+}
+
+th,
+td {
+    border: 1px solid #334155;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #111827;
+    color: #38BDF8;
+}
+
+.observacao {
+    color: #94A3B8;
+    font-size: 13px;
+}
+
+figure {
+    margin: 20px 0;
+    text-align: center;
+}
+
+figure img {
+    height: 170px;
+    max-width: 100%;
+}
+
+figcaption {
+    color: #94A3B8;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+fieldset {
+    background-color: #111827;
+    border: 1px solid #334155;
+    padding: 20px;
+}
+
+legend {
+    color: #38BDF8;
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    background-color: #090D16;
+    border: 1px solid #475569;
+    color: #F8FAFC;
+    font-family: Arial, Verdana, sans-serif;
+    font-size: 15px;
+    padding: 10px;
+    width: 100%;
+}
+
+textarea {
+    height: 120px;
+}
+
+.botao-enviar,
+.botao-limpar {
+    cursor: pointer;
+    margin-top: 18px;
+    margin-right: 8px;
+}
+
+.botao-limpar {
+    background-color: #111827;
+    border: 1px solid #38BDF8;
+    color: #F8FAFC;
+    padding: 10px 16px;
+}
+
+.aviso {
+    background-color: rgba(249, 115, 22, 0.10);
+    border: 1px solid #F97316;
+    color: #F8FAFC;
+    margin-top: 20px;
+    padding: 12px;
+}
+
+#rodape {
+    background-color: #111827;
+    border-top: 1px solid #334155;
+    color: #94A3B8;
+    font-size: 13px;
+    padding: 12px;
+    text-align: center;
+}
+
+/* Formação acadêmica: linha do tempo */
+.linha-tempo {
+    border-left: 2px solid #38BDF8;
+    margin: 20px 0;
+    padding-left: 18px;
+}
+
+.item-formacao {
+    margin-bottom: 22px;
+}
+
+.categoria-formacao {
+    color: #38BDF8;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.item-formacao h3 {
+    color: #F8FAFC;
+    font-size: 17px;
+    margin: 6px 0;
+}
+
+.item-formacao p {
+    color: #94A3B8;
+    margin: 0;
+}
+
+/* Cursos e certificações em blocos */
+.lista-cursos {
+    margin-top: 12px;
+}
+
+.curso {
+    background-color: #111827;
+    border: 1px solid #334155;
+    display: inline-block;
+    margin: 5px 1% 10px 0;
+    padding: 14px;
+    vertical-align: top;
+    width: 46%;
+}
+
+.curso strong {
+    color: #F8FAFC;
+}
+
+.curso p {
+    color: #94A3B8;
+    font-size: 14px;
+    margin: 5px 0 0 0;
+}
+

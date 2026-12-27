@@ -1,0 +1,6 @@
+print("-----Menu-----")
+print("1 - Verificar Combustivel")
+print("2 - Ativar escudo de proteção")
+print("3 - Modo de auto-destruição")
+print("-------------")
+opção = int(input("ecolha uma opção:"))
